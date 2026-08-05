@@ -1,0 +1,1 @@
+/Users/andrey/repos/odds-dev/_temp/test-app/out/work/goodbyeworld-2.0/classes/com/example/goodbyeworld/MainActivity.class

@@ -1,0 +1,1 @@
+/Users/andrey/repos/odds-dev/_temp/test-app/out/work/helloworld-1.0/classes/com/example/helloworld/MainActivity.class

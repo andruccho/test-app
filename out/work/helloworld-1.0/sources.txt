@@ -1,0 +1,1 @@
+/Users/andrey/repos/odds-dev/_temp/test-app/apps/helloworld/src/com/example/helloworld/MainActivity.java

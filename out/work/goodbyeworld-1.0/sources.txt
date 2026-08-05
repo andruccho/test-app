@@ -1,0 +1,1 @@
+/Users/andrey/repos/odds-dev/_temp/test-app/apps/goodbyeworld/src/com/example/goodbyeworld/MainActivity.java
